@@ -10,13 +10,40 @@
 <body>
 
     <header>
-        <p class="subtitle">STRATEGY BOARD GAME</p>
+        <p class="subtitle">ONLINE STRATEGY GAME</p>
         <h1>벽바둑 II</h1>
-        <p class="description">이동하고, 가로막고, 영역을 차지하세요.</p>
+        <p class="description">
+            이동하고, 가로막고, 영역을 차지하세요.
+        </p>
     </header>
 
     <main>
+
+        <div class="online-panel">
+
+            <button id="createRoomButton"
+                onclick="createRoom()">
+                친구와 온라인 대결
+            </button>
+
+            <div id="inviteArea" hidden>
+                <p>친구에게 초대 링크를 보내세요.</p>
+
+                <input id="inviteLink" readonly>
+
+                <button onclick="copyInvite()">
+                    초대 링크 복사
+                </button>
+            </div>
+
+            <p id="onlineStatus">
+                로컬 2인 대결 모드
+            </p>
+
+        </div>
+
         <div class="scoreboard">
+
             <div class="player red">
                 <span>PLAYER 1</span>
                 <strong id="redScore">0</strong>
@@ -28,6 +55,7 @@
                 <strong id="blueScore">0</strong>
                 <small>확보 영역</small>
             </div>
+
         </div>
 
         <div id="status"></div>
@@ -35,16 +63,23 @@
         <div id="board"></div>
 
         <div class="controls">
-            <button onclick="resetGame()">다시 시작</button>
-            <button onclick="showRules()">게임 규칙</button>
+            <button onclick="resetGame()">
+                다시 시작
+            </button>
+            <button onclick="showRules()">
+                게임 규칙
+            </button>
         </div>
+
     </main>
 
     <footer>
-        WALL GO II · Fan-made Project · V1.0
+        WALL GO II · Fan-made Project · V2.0
     </footer>
 
     <script src="game.js"></script>
+    <script type="module" src="online.js"></script>
+
 </body>
 </html>
 

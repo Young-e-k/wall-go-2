@@ -200,3 +200,53 @@ footer {
     color: #788496;
     font-size: 11px;
 }
+
+
+/* 온라인 멀티플레이 디자인 */
+
+.online-panel {
+    background: #1d2837;
+    border: 1px solid #46566c;
+    border-radius: 12px;
+    padding: 16px;
+    margin-bottom: 18px;
+}
+
+#createRoomButton {
+    width: 100%;
+    background: #426db0;
+    font-weight: bold;
+}
+
+#inviteArea {
+    margin-top: 12px;
+}
+
+#inviteArea p {
+    font-size: 13px;
+    color: #a1aab8;
+}
+
+#inviteLink {
+    width: 100%;
+    background: #0b1019;
+    color: white;
+    border: 1px solid #46566c;
+    border-radius: 8px;
+    padding: 12px;
+    margin-bottom: 10px;
+}
+
+#inviteArea button {
+    width: 100%;
+}
+
+#onlineStatus {
+    color: #d8b67b;
+    font-size: 13px;
+    margin-bottom: 0;
+}
+
+[hidden] {
+    display: none !important;
+}
