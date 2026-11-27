@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>벽바둑 II</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <p class="subtitle">STRATEGY BOARD GAME</p>
+        <h1>벽바둑 II</h1>
+        <p class="description">이동하고, 가로막고, 영역을 차지하세요.</p>
+    </header>
+
+    <main>
+        <div class="scoreboard">
+            <div class="player red">
+                <span>PLAYER 1</span>
+                <strong id="redScore">0</strong>
+                <small>확보 영역</small>
+            </div>
+
+            <div class="player blue">
+                <span>PLAYER 2</span>
+                <strong id="blueScore">0</strong>
+                <small>확보 영역</small>
+            </div>
+        </div>
+
+        <div id="status"></div>
+
+        <div id="board"></div>
+
+        <div class="controls">
+            <button onclick="resetGame()">다시 시작</button>
+            <button onclick="showRules()">게임 규칙</button>
+        </div>
+    </main>
+
+    <footer>
+        WALL GO II · Fan-made Project · V1.0
+    </footer>
+
+    <script src="game.js"></script>
+</body>
+</html>
+
